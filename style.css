@@ -1,0 +1,50 @@
+/* ==============================
+   TORONTO CUPCAKE COLOUR 
+================================ */
+
+:root {
+    --pink: #FF0099;
+    --dark-pink: #A23E74;
+    --light-pink: #FFB8E3;
+    --blue: #28D1F7;
+    --brown: #8F4A4A;
+    --grey: #7E7E7E;
+    --white: #FFFFFF;
+}
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #333333;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 500;
+}
+
+.website {
+    width: 96%;
+    max-width: 1200px;
+    margin: 8px auto;
+    background-color: var(--white);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navigation a {
+    color: var(--pink);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: var(--dark-pink);
+}
