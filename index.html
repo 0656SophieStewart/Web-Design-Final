@@ -23,29 +23,32 @@
     <div class="website">
 
         <!-- Figure out why it wont allign + why its small -->
+
         <!-- HEADER -->
         <header class="header">
 
-            <div class="brand">
-                <picture>
-                    <source media="(min-width: 1000px)"
-                            srcset="images/assets/icons/assign-1-logo-lg.png">
+        <!-- Logo -->
+        <a href="index.html" class="brand">
+            <img
+            src="images/assets/images/images/large/assign-1-logo.webp"
+            alt="Toronto Cupcake logo">
+        </a>
 
-                    <source media="(min-width: 600px)"
-                            srcset="images/assets/icons/assign-1-logo-md.png">
+        <!-- Navigation -->
+        <nav class="navigation">
 
-                    <img src="images/assets/icons/assign-1-logo-sm.png"
-                        alt="Toronto Cupcake logo">
-                </picture>
+            <a href="index.html">Home</a>
 
-                <h1>TORONTO CUPCAKE</h1>
-            </div>
+            <a href="products.html">Products</a>
 
-            <nav class="navigation">
-                <a href="#">Home</a>
-                <a href="#products">Products</a>
-                <a href="#about">About</a>
-            </nav>
+            <a href="about.html">About</a>
+
+            <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+            <i class="bi bi-cart3"></i>
+            <span id="cart-count">0</span>
+            </a>
+
+        </nav>
 
         </header>
 
