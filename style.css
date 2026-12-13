@@ -1,6 +1,5 @@
-
 /* =====================================
-   Tornto Cupcake Colours
+   Toronto Cupcake Colours
 ===================================== */
 
 :root {
@@ -24,15 +23,15 @@
 
 body {
     margin: 0;
-    background-color: #333333;
+    background-color: var(--white);
     font-family: 'Quicksand', sans-serif;
     font-weight: 500;
 }
 
 .website {
-    width: 96%;
-    max-width: 1200px;
-    margin: 8px auto;
+    width: 100%;
+    max-width: none;
+    margin: 0;
     background-color: var(--white);
 }
 
@@ -275,7 +274,7 @@ body {
 
 
 /* =====================================
-   Info
+   Information
 ===================================== */
 
 .information {
@@ -544,3 +543,87 @@ body {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* About Page :D */
+
+.about-banner {
+  background-color: #FF0099;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.about-banner h1 {
+  font-family: 'Coiny', cursive;
+  margin: 0;
+}
+
+.about-section {
+  background-color: #FFFFFF;
+  padding: 40px 20px;
+}
+
+.about-section .row {
+  min-height: 300px;
+}
+
+.about-text {
+  padding: 25px;
+}
+
+.about-text h2 {
+  font-family: 'Coiny', cursive;
+  color: #A23E74;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-family: 'Quicksand', sans-serif;
+  color: #7E7E7E;
+  line-height: 1.7;
+}
+
+.about-image {
+  padding: 20px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+/* mobile */
+
+@media (max-width: 767px) {
+  .about-section {
+    padding: 25px 15px;
+  }
+
+  .about-image img {
+    height: auto;
+  }
+
+  .about-text {
+    padding: 20px 10px;
+  }
+}
