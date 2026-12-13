@@ -424,3 +424,96 @@
     </section>
 
   </main>
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- footer -->
+  <footer class="footer">
+
+    <div class="container-fluid">
+
+      <div class="row footer-content">
+
+        <div class="col-12 col-md-4 social-section">
+          <a href="#" aria-label="Instagram">
+            <i class="bi bi-instagram"></i> Instagram
+          </a>
+
+          <a href="#" aria-label="Facebook">
+            <i class="bi bi-facebook"></i> Facebook
+          </a>
+        </div>
+
+
+        <div class="col-12 col-md-4 footer-column">
+          <h3>Useful Links</h3>
+          <a href="https://cupcakestakethecake.blogspot.com">Cupcakes that Take The Cake</a>
+          <a href="https://www.callmecupcake.se">Call Me Cupcake - Food Photogaphy</a>
+          
+        </div>
+
+
+        <div class="col-12 col-md-4 footer-column">
+          <h3>Contact Us</h3>
+          <p>Toronto Cupcake</p>
+          <a href="#">Contact Information</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>Website Terms | Privacy Policy</p>
+        <p>All rights reserved © Toronto Cupcake</p>
+      </div>
+
+    </div>
+
+  </footer>
+
+
+
+
+
+
+
+  <!-- mess around with cart counter -->
+  <script>
+    let cartCount = 0;
+
+    const cartDisplay = document.getElementById("cart-count");
+    const addButtons = document.querySelectorAll(".add-button");
+
+    addButtons.forEach(function(button) {
+
+      button.addEventListener("click", function() {
+
+        cartCount++;
+
+        cartDisplay.textContent = cartCount;
+
+        button.textContent = "Added!";
+
+        setTimeout(function() {
+          button.textContent = "Add to Cart";
+        }, 1000);
+
+      });
+
+    });
+  </script>
+
+
+  <!-- BS-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
