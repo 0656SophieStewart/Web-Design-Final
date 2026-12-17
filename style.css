@@ -788,7 +788,95 @@ body {
 }
 
 
+/* Footer Fix */
 
+.footer {
+    border: none;
+}
+
+.footer-content {
+    display: flex;
+    align-items: flex-start;
+    padding: 30px 5%;
+    margin: 0;
+}
+
+.social-section,
+.footer-column {
+    flex: 1;
+    padding: 20px;
+    border: none;
+}
+
+/* Social Links */
+
+.social-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-section a {
+    text-decoration: none;
+}
+
+/* Colums */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    margin-bottom: 8px;
+}
+
+.footer-column p {
+    margin: 0;
+}
+
+.footer-column a {
+    text-decoration: none;
+}
+
+
+.footer-bottom {
+    border: none;
+    border-top: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    margin: 0;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .social-section,
+    .footer-column {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+}
 
 
 
